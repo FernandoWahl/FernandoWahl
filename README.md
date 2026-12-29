@@ -3,7 +3,9 @@
   <img alt="Fernando Wahl, desenvolvedor de software, Brasil. O céu do banner é dia no tema claro e noite no escuro." src="assets/ceu-light.svg" width="100%">
 </picture>
 
-Oi, sou o Fernando. No trabalho, faço microsserviços em Java. Fora dele, crio apps para o computador, servidores para hospedar em casa e integrações para coisas que não vieram com uma.
+Oi, sou o Fernando. Crio ferramentas de código aberto que eu mesmo queria usar: um papel de parede que acompanha o céu de verdade, um servidor que leva o WhatsApp para dentro da IA, um aquecedor que conversa com a casa.
+
+Gosto de software que roda na sua máquina e deixa os dados com você.
 
 **[fwahl.me](https://fwahl.me)** &nbsp;·&nbsp; **[Apoiar meus projetos](https://github.com/sponsors/FernandoWahl)**
 
@@ -30,7 +32,6 @@ Oi, sou o Fernando. No trabalho, faço microsserviços em Java. Fora dele, crio 
 
 No macOS, o DeskWeb também instala pelo **[Homebrew](https://github.com/FernandoWahl/homebrew-tap)**.
 
-## Com o que trabalho
+## O que uso
 
-- **No trabalho:** Java, Spring, Oracle, MongoDB, RabbitMQ
-- **Nos meus projetos:** Go, Swift, Rust, Vue, Node.js, SQLite, Docker
+Go, Swift, Rust, Vue, Node.js, SQLite e Docker.
